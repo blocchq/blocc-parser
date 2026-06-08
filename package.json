@@ -1,0 +1,10 @@
+{
+  "name": "blocc-parser",
+  "version": "1.0.0",
+  "description": "Tree-sitter based code parser for Blocc",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "web-tree-sitter": "^0.22.2"
+  }
+}
