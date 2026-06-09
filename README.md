@@ -264,10 +264,10 @@ projects/scan.php
 ```
 
 The data produced by this parser powers:
-- 📊 The **Codebase Graph** — visual node map of your project
-- 🔍 **Node Search** — find any function, class, or component instantly
-- 🤖 **AI Enlighten** — ask questions scoped to specific nodes
-- 📡 **Endpoint Catalogue** — auto-documented REST routes
+- The **Codebase Graph** — visual node map of your project
+- **Node Search** — find any function, class, or component instantly
+- **AI Enlighten** — ask questions scoped to specific nodes
+- **Endpoint Catalogue** — auto-documented REST routes
 
 ---
 
